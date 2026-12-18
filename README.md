@@ -68,7 +68,7 @@ Windows 对应路径一般是：
 - 使用 skill-creator 的 `quick_validate.py` 校验：`Skill is valid!`
 - 结构校验只证明 Skill 格式有效，不代表教学效果已验证；医学结论请在每次使用前核对当前适用指南与原文。
 
-## 说明
+## 许可证
 
-- 本仓库未附开源许可证；如需公开分发或再发布，请先添加 LICENSE。
+- 本仓库采用 [MIT License](LICENSE)。
 - 内容用于医学教育与学习，不替代临床诊疗。
